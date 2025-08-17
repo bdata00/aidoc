@@ -1,0 +1,106 @@
+## 🧠 Prompt: Build a Full-Feature Information Management System for THACO Group
+
+### 🧾 Background
+THACO Group is a multi-sector corporation with a complex organizational structure across 3 levels:
+- **Level 1:** National (Head Office – VPDH)
+- **Level 2:** Regions & Functional Divisions (Miền Bắc, Miền Nam, Khối Sản Xuất)
+- **Level 3:** Branches & Factories (e.g., THACO AUTO Hải Phòng, THACO AUTO Bình Dương...)
+
+The purpose is to build a centralized **Information Management System** to store, manage, publish and analyze communication content across all units, integrated with AI and smart dashboards.
+
+---
+
+### 🧩 Tech Stack Suggestion (can be customized):
+- **Frontend:** React + TailwindCSS
+- **Backend:** FastAPI (Python)
+- **Database:** PostgreSQL
+- **Storage:** AWS S3 or Supabase Storage
+- **AI integration:** OpenAI GPT + Sentiment classifier + Clustering
+- **Authentication:** JWT + RBAC (role-based access control)
+
+---
+
+### ✅ System Features Overview
+
+#### 1. Organizational Unit Management (OU Management)
+- Support 3-level hierarchy (Level 1 – 2 – 3)
+- Create/Update/Delete organizational units
+- Assign parent-child structure
+- Assign unit manager with permissions
+
+#### 2. User & Role Management
+- Roles: Super Admin, Region Admin, Unit Admin, Editor, Viewer
+- Assign users to organizational units
+- Permission matrix per feature (CRUD, approval, sharing)
+
+#### 3. Media & Content Management
+- Upload/Download files (doc, pdf, image, audio, video)
+- Create and edit documents online (Word, Excel, PPT)
+- Organize into folders/albums
+- Share via URL with permission levels
+- Support tagging (labels, hashtags)
+- Detect duplicate file names
+
+#### 4. Approval Workflow System
+- Multi-step approval workflow
+- Define approvers per unit or region
+- Track status: Draft → In Review → Approved → Published
+- Record version history per content
+- Notification system (web + mobile)
+
+#### 5. Channel Management
+- Register communication channels (Website, FB, Youtube...)
+- Tag channels by region/platform/category
+- Assign responsible staff
+- Track likes, shares, comments from internal & external sources
+
+#### 6. Press & Media Content Archiving
+- Capture screenshots from online press
+- Upload scanned articles
+- Label/classify content by source, topic, date
+- Reminder for unprocessed content
+- Record all modification history
+
+#### 7. Data Collection & Sentiment Analysis
+- Set unlimited keywords
+- Crawl content from web, press, social media
+- Sentiment classification: positive/neutral/negative
+- Detect trending topics, sources
+- Alert system with defined reaction time:
+  - Top news site < 1h
+  - Web articles < 2h
+  - Influencers < 4h
+  - General social posts < 24h
+
+#### 8. Dashboard & Reporting
+- Visual dashboards with graphs
+- Show channel stats, user interaction, publication metrics
+- AI-generated insights & natural language summaries
+- Exportable reports
+
+#### 9. Security & Ownership
+- Deploy system & store source code on THACO infrastructure
+- Daily data backup
+- AI-generated alerts on potential breaches
+- Full control over upgrades/expansion
+
+---
+
+### 📦 Output
+- Backend REST APIs with full RBAC
+- Frontend UI per role (admin, unit manager, user)
+- PostgreSQL schema with OU/user/content/approval tracking
+- Admin panel for config
+- Integration with AI services (text analysis, sentiment, NLP summaries)
+
+### 📌 Request
+Please build a complete system that supports all the above functionalities, structured by modules for maintainability, and ready for deployment on Replit Cloud or similar PaaS.
+
+Use clear folder architecture, dependency management, and documentation for each module.
+
+---
+
+### 🔖 Extra
+- Multilingual UI support (default: Vietnamese)
+- Optional: Integrate with My THACO via API for content sharing
+- Optional: OAuth2/SSO login (Microsoft or THACO internal)
